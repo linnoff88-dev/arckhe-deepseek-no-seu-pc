@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>DeepSeek no seu PC: cabe ou não cabe?</title>
 <meta name="description" content="Diga a memória e o disco do seu computador e veja qual versão do DeepSeek V4.1 Flash 1214 cabe, o que se perde e quanto custa pela API.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Sora:wght@700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0c10;--card:#17171e;--tx:#f2f2f5;--mut:#b4b4c0;--ln:#2c2c37;--amb:#FACC15;--link:#FACC15;--ok:#4ade80;--no:#f87171;--sky:#38bdf8;--pro:#cbd5e1}
-body.light{--bg:#fafaf7;--card:#fff;--tx:#17171e;--mut:#52525e;--ln:#dcdce2;--link:#854d0e;--ok:#15803d;--no:#b91c1c;--sky:#0369a1;--pro:#b45309}
+:root{--bg:#0c0c10;--card:#17171e;--tx:#f2f2f5;--mut:#b4b4c0;--ln:#2c2c37;--amb:#6C67BD;--link:#6C67BD;--ok:#4ade80;--no:#f87171;--sky:#697B93;--pro:#cbd5e1}
+body.light{--bg:#fafaf7;--card:#fff;--tx:#17171e;--mut:#52525e;--ln:#dcdce2;--link:#6C67BD;--ok:#15803d;--no:#b91c1c;--sky:#697B93;--pro:#b45309}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:17px/1.6 Inter,sans-serif}
 main,nav{max-width:860px;margin:auto;padding:0 20px}nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-top:16px;font-weight:600}
 nav a{text-decoration:none;color:var(--mut)}nav .e{flex:1}button{font:inherit;cursor:pointer}
@@ -22,7 +23,7 @@ footer{text-align:center;color:var(--mut);padding:30px 20px 50px}
 </style>
 </head>
 <body>
-<nav><a data-t="volta" id="volta" href="../guia/"></a><span class="e"></span><a href="https://inema.club" target="_blank" rel="noopener" style="color:var(--sky)">INEMA.CLUB</a>-<a href="https://inema.pro" target="_blank" rel="noopener" style="color:var(--pro)">PRO</a>
+<nav><a data-t="volta" id="volta" href="../guia/"></a><span class="e"></span><a href="https://arckhe" target="_blank" rel="noopener" style="color:var(--sky)">ARCKHÉ AI</a>-<a href="https://arckhe.pro" target="_blank" rel="noopener" style="color:var(--pro)">PRO</a>
 <button data-l="pt">PT</button><button data-l="en">EN</button><button data-l="es">ES</button><button id="tema" aria-label="tema claro ou escuro">☀️</button></nav>
 <main>
 <h1 data-t="h1"></h1><p class="m" data-t="sub"></p>
@@ -33,7 +34,7 @@ footer{text-align:center;color:var(--mut);padding:30px 20px 50px}
 <div class="c"><h2 data-t="q3"></h2><div class="g"><label><span data-t="maq"></span><input id="maq" type="number" min="0" inputmode="decimal" value="4000"></label><label><span data-t="wat"></span><input id="wat" type="number" min="0" inputmode="decimal" value="200"></label><label><span data-t="kwh"></span><input id="kwh" type="number" min="0" step="0.01" inputmode="decimal" value="0.17"></label></div><div id="paga" style="margin-top:16px"></div><p class="m" data-t="avm"></p></div>
 <p class="m" data-t="nota"></p>
 </main>
-<footer><span data-t="fim"></span> <a href="https://inema.club">inema.club</a></footer>
+<footer><span data-t="fim"></span> <a href="https://arckhe">arckhe</a></footer>
 <script id="dados" type="application/json">{"conferido_em": "2026-12-24", "modelo": "DeepSeek-V4.1-Flash-1214", "unidade": "GB (1 GB = 1.000.000.000 bytes)", "fontes": {"original": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214", "tamanhos_memoria_fidelidade": "https://unsloth.ai/docs/models/deepseek-v4.1-flash", "precos_deepseek": "https://api-docs.deepseek.com/quick_start/pricing", "precos_claude": "https://platform.claude.com/docs/en/about-claude/pricing", "sem_trava": "cartão público de uma versão sem trava no Hugging Face, lido em 24/12/2026"}, "versoes": [{"id": "UD-IQ1_S", "bits": "1 bit", "pesos": 122.4, "tabela": 110.6, "minimo": 64, "fidelidade": 88.51, "sem_trava": false}, {"id": "UD-IQ1_M", "bits": "1 bit", "pesos": 139.8, "tabela": 110.6, "minimo": 64, "fidelidade": 91.03, "sem_trava": false}, {"id": "UD-IQ2_XXS", "bits": "2 bits", "pesos": 165.3, "tabela": 135.2, "minimo": 92, "fidelidade": 92.93, "sem_trava": false}, {"id": "UD-Q2_K_XL", "bits": "2 bits", "pesos": 199.6, "tabela": 135.2, "minimo": 92, "fidelidade": 94.52, "sem_trava": false}, {"id": "UD-IQ3_XXS", "bits": "3 bits", "pesos": 233.5, "tabela": 161.3, "minimo": 92, "fidelidade": 95.98, "sem_trava": false}, {"id": "UD-IQ3_S", "bits": "3 bits", "pesos": 262.3, "tabela": 161.3, "minimo": 128, "fidelidade": 97.02, "sem_trava": false}, {"id": "UD-Q3_K_XL", "bits": "3 bits", "pesos": 282.3, "tabela": 208.9, "minimo": 128, "fidelidade": 97.6, "sem_trava": false}, {"id": "UD-Q8_K_XL", "bits": "original", "pesos": 305.6, "tabela": 202.8, "minimo": 192, "fidelidade": 100.0, "sem_trava": false}, {"id": "sem-trava-128", "bits": "1 bit", "pesos": 115.8, "tabela": 110.6, "minimo": 128, "fidelidade": null, "sem_trava": true}, {"id": "sem-trava-256", "bits": "3 bits", "pesos": 226.6, "tabela": 208.9, "minimo": 256, "fidelidade": null, "sem_trava": true}, {"id": "sem-trava-512", "bits": "original editado", "pesos": 305.6, "tabela": 208.9, "minimo": 512, "fidelidade": null, "sem_trava": true}], "precos_usd_por_milhao": {"deepseek_fora_do_pico": {"entrada": 0.15, "saida": 0.6}, "deepseek_pico": {"entrada": 0.3, "saida": 1.2}, "claude_opus_5_5": {"entrada": 4.0, "saida": 20.0}}}</script>
 <script>
 const D=JSON.parse(document.getElementById('dados').textContent);

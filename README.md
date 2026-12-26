@@ -1,6 +1,6 @@
 # DeepSeek no seu PC
 
-[![DeepSeek no seu PC: cabe ou não cabe?](guia/assets/banner.jpg)](https://inematds.github.io/deepseek-no-seu-pc/guia/)
+[![DeepSeek no seu PC: cabe ou não cabe?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-deepseek-no-seu-pc/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ O DeepSeek V4.1 Flash 1214 é um modelo de IA aberto: dá para baixar e rodar no
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/deepseek-no-seu-pc/guia/** · Calculadora no navegador: **https://inematds.github.io/deepseek-no-seu-pc/calculadora/** · Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-deepseek-no-seu-pc/guia/** · Calculadora no navegador: **https://linnoff88-dev.github.io/arckhe-deepseek-no-seu-pc/calculadora/** · Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
 
 ## Peça para a sua IA fazer com você
 
 ```
-Leia o repositório https://github.com/inematds/deepseek-no-seu-pc (README e cabe.py).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-deepseek-no-seu-pc (README e cabe.py).
 Me explique em linguagem simples o que ele calcula e o que ele não mede. Não instale nem baixe nada ainda.
 Depois do meu sim:
 1. Baixe o kit numa pasta minha e rode os testes.
@@ -58,7 +58,7 @@ Este kit serve para você decidir se vale rodar o novo DeepSeek no seu computado
 Só a biblioteca padrão do Python 3.9+. Não baixa modelo e não chama IA; só `cartao dono/modelo` usa a internet, para ler uma página pública. Testado em Linux com Python 3.12 (24/12/2026); macOS e Windows não foram testados. No Windows, informe `--ram`.
 
 ```bash
-git clone https://github.com/inematds/deepseek-no-seu-pc
+git clone https://github.com/linnoff88-dev/arckhe-deepseek-no-seu-pc
 cd deepseek-no-seu-pc
 python3 -m unittest discover -s testes -p 'teste_*.py'
 python3 cabe.py cabe
@@ -107,13 +107,13 @@ Não medimos velocidade, consumo de luz nem a qualidade da versão sem trava. O 
 
 ## Versão sem trava: responsabilidade
 
-É o modelo alterado para recusar menos. Ele não fica mais inteligente e não avisa quando o pedido é perigoso. Teste de segurança, só em sistema seu ou com permissão por escrito. Regras e laboratório: [ia-sem-censura-defensiva](https://github.com/inematds/ia-sem-censura-defensiva).
+É o modelo alterado para recusar menos. Ele não fica mais inteligente e não avisa quando o pedido é perigoso. Teste de segurança, só em sistema seu ou com permissão por escrito. Regras e laboratório: [ia-sem-censura-defensiva](https://github.com/linnoff88-dev/arckhe-ia-sem-censura-defensiva).
 
 ## Combina com
 
-- [ia-sem-censura-pronta](https://github.com/inematds/ia-sem-censura-pronta): um modelo sem trava que roda em 32 GB.
-- [compare-sua-ia-local](https://github.com/inematds/compare-sua-ia-local): medir resposta, tempo e memória de modelos locais.
-- [provedores-semcensura](https://github.com/inematds/provedores-semcensura): onde usar pela internet.
-- [ia-no-bolso](https://github.com/inematds/ia-no-bolso): IA sem internet no celular.
+- [ia-sem-censura-pronta](https://github.com/linnoff88-dev/arckhe-ia-sem-censura-pronta): um modelo sem trava que roda em 32 GB.
+- [compare-sua-ia-local](https://github.com/linnoff88-dev/arckhe-compare-sua-ia-local): medir resposta, tempo e memória de modelos locais.
+- [provedores-semcensura](https://github.com/linnoff88-dev/arckhe-provedores-semcensura): onde usar pela internet.
+- [ia-no-bolso](https://github.com/linnoff88-dev/arckhe-ia-no-bolso): IA sem internet no celular.
 
-Projeto educacional e gratuito do [INEMA.CLUB](https://inema.club). Licença no arquivo `LICENSE`.
+Projeto educacional e gratuito do [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-deepseek-no-seu-pc). Licença no arquivo `LICENSE`.

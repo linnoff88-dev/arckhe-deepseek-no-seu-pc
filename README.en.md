@@ -1,6 +1,6 @@
 # DeepSeek on your PC
 
-[![DeepSeek on your PC: does it fit or not?](guia/assets/banner-en.jpg)](https://inematds.github.io/deepseek-no-seu-pc/guia/en/)
+[![DeepSeek on your PC: does it fit or not?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-deepseek-no-seu-pc/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ DeepSeek V4.1 Flash 1214 is an open AI model: you can download it and run it on 
 
 ## 📖 User guide
 
-Full guide: **https://inematds.github.io/deepseek-no-seu-pc/guia/en/** · Calculator in the browser: **https://inematds.github.io/deepseek-no-seu-pc/calculadora/?l=en** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
+Full guide: **https://linnoff88-dev.github.io/arckhe-deepseek-no-seu-pc/guia/en/** · Calculator in the browser: **https://linnoff88-dev.github.io/arckhe-deepseek-no-seu-pc/calculadora/?l=en** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
 
 ## Ask your AI to do it with you
 
 ```
-Read the repository https://github.com/inematds/deepseek-no-seu-pc (README and cabe.py).
+Read the repository https://github.com/linnoff88-dev/arckhe-deepseek-no-seu-pc (README and cabe.py).
 Explain to me in plain language what it calculates and what it does not measure. Do not install or download anything yet.
 After I say yes:
 1. Download the kit into a folder of mine and run the tests.
@@ -60,7 +60,7 @@ Only the Python 3.9+ standard library. It does not download a model and does not
 > **Note:** the program's output is in Portuguese.
 
 ```bash
-git clone https://github.com/inematds/deepseek-no-seu-pc
+git clone https://github.com/linnoff88-dev/arckhe-deepseek-no-seu-pc
 cd deepseek-no-seu-pc
 python3 -m unittest discover -s testes -p 'teste_*.py'
 python3 cabe.py cabe
@@ -109,13 +109,13 @@ We did not measure speed, power consumption or the quality of the uncensored ver
 
 ## Uncensored version: responsibility
 
-It is the model altered to refuse less. It does not get any smarter and it does not warn you when a request is dangerous. Security testing only on a system of your own or with written permission. Rules and lab: [ia-sem-censura-defensiva](https://github.com/inematds/ia-sem-censura-defensiva).
+It is the model altered to refuse less. It does not get any smarter and it does not warn you when a request is dangerous. Security testing only on a system of your own or with written permission. Rules and lab: [ia-sem-censura-defensiva](https://github.com/linnoff88-dev/ia-sem-censura-defensiva).
 
 ## Goes well with
 
-- [ia-sem-censura-pronta](https://github.com/inematds/ia-sem-censura-pronta): an uncensored model that runs in 32 GB.
-- [compare-sua-ia-local](https://github.com/inematds/compare-sua-ia-local): measure the response, time and memory of local models.
-- [provedores-semcensura](https://github.com/inematds/provedores-semcensura): where to use it over the internet.
-- [ia-no-bolso](https://github.com/inematds/ia-no-bolso): AI without internet on your phone.
+- [ia-sem-censura-pronta](https://github.com/linnoff88-dev/ia-sem-censura-pronta): an uncensored model that runs in 32 GB.
+- [compare-sua-ia-local](https://github.com/linnoff88-dev/compare-sua-ia-local): measure the response, time and memory of local models.
+- [provedores-semcensura](https://github.com/linnoff88-dev/provedores-semcensura): where to use it over the internet.
+- [ia-no-bolso](https://github.com/linnoff88-dev/ia-no-bolso): AI without internet on your phone.
 
-A free, educational project by [INEMA.CLUB](https://inema.club). License in the `LICENSE` file.
+A free, educational project by [ARCKHÉ AI](https://arckhe). License in the `LICENSE` file.
